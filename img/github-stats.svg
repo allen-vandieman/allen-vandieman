@@ -7,7 +7,7 @@
 <rect x="138" y="0" width="80" height="20" fill="#555" rx="3"/>
 <rect x="218" y="0" width="50" height="20" fill="#007ec6" rx="3"/>
 <text x="178.0" y="14" text-anchor="middle">Stars</text>
-<text x="243.0" y="14" text-anchor="middle">2</text>
+<text x="243.0" y="14" text-anchor="middle">1</text>
 <rect x="274" y="0" width="106" height="20" fill="#555" rx="3"/>
 <rect x="380" y="0" width="50" height="20" fill="#007ec6" rx="3"/>
 <text x="327.0" y="14" text-anchor="middle">Public Repos</text>
